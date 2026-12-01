@@ -18,7 +18,7 @@ individuales y la otra de administrar el arreglo de mensajes e interactuar con e
 
 <div align="justify">
   
-* **Clase** `Mensaje` **:** permite representar un mensaje telefónico con su contenido en texto y un estado boleado que indica si ya fue escuchado. Incluye constructores (por omisión, con contenido y de copia), métodos inspectores y modificadores, así como los métodos `escuchar()` que devuelve el texto y marca el mensaje como escuchado; y `fueEscuchado()` para consultar su estado.
+* **Clase** `Mensaje` **:** permite representar un mensaje telefónico con su contenido en texto y un estado booleano que indica si ya fue escuchado. Incluye constructores (por omisión, con contenido y de copia), métodos inspectores y modificadores, así como los métodos `escuchar()` que devuelve el texto y marca el mensaje como escuchado; y `fueEscuchado()` para consultar su estado.
 
 * **Clase** `Contestadora`**:** se encarga de gestionar un arreglo de objetos `Mensaje` con capacidad para 10 mensajes por omisión o una capacidad personalizada. Al agregar un mensaje busca la primera casilla disponible (`null` o ya escuchada) y registra su orden de llegada para poder identificar siempre el mensaje más reciente sin escuchar. A su vez, permite reproducir todos los mensajes pendientes contabilizando cuántos fueron leídos e incluye el método `main` para controlar la interacción con el usuario.
 
